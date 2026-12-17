@@ -2,7 +2,7 @@
 
 Autores:
 
-Patricio Pizarro Manzano. *
+Patricio Pizarro Manzano.
 Catherinne Pasmiño Andrade. *
 Xenia Andaur Estica
 
