@@ -50,14 +50,6 @@ Parámetros en `config.yaml`: semilla principal 20261212 (SMAA, permutaciones), 
 ## Datos sintéticos (declarados)
 `experiment_synthetic.py` + `src/ssvsa/synthetic.py`: para cada año e instancia genera 2.000 instancias remuestreando por bloques móviles (Künsch, 1989) las semanas de urgencia (L = 2; L = 1 en peak) y los meses del REM20, con los mismos índices para los tres hospitales. Recalcula K1–K5, pesos CRITIC y órdenes en cada réplica. Salidas en `results/ssvsa_sintetico/` (`parametros.json` guarda generador, parámetros y semilla; `generador_vs_real.csv` el sesgo del generador). Los datos sintéticos no son observaciones nuevas.
 
-## Revisión (observaciones del profesor)
-- K1 corregido: hospitalizaciones desde urgencia (IdCausa 25) por día-cama disponible, sobre días de meses informados (Casablanca no informa ene–jun 2024). El K1 original (atenciones/cama/día, defectuoso) se conserva como `K1_original` solo para declararlo.
-- `experiment_variants.py` -> `results/ssvsa_variantes/`: CRITIC sobre min-máx vs vectorial (`critic_escala.csv`), cota de dispersión con m = 3 (`critic_dispersion.csv`) y primer lugar en las 72 configuraciones con K1 corregido y original (`configuraciones.csv`).
-
-- Ambas versiones de K1: `run_all.py` repite el análisis completo con el K1 original en `results/ssvsa_k1original/` y `results/ssvsa_2025_k1original/`; las salidas sintéticas llevan la columna `K1` (corregido u original).
-- `results/ssvsa_variantes/sensibilidad_K5.csv`: primer lugar sin K5 y con el K5 de Casablanca sustituido por la mediana.
-- `results/ssvsa_variantes/quitar_uno_m2.csv`: caso m = 2 (SAW min-máx con CRITIC empata en 0,5 si no hay dominancia; con dominancia CRITIC es 0/0 y se usan pesos iguales).
-- Hospitalizaciones desde urgencia: registro de Atenciones de urgencia, IdCausa 25 ("Sección 2. Total hospitalizaciones por grupo de causa"); el REM20 solo aporta días-cama.
 
 ## Estructura
 - `src/ssvsa/mcda.py`: normalizaciones, CRITIC, TOPSIS, suma ponderada.
