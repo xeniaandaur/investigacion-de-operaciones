@@ -1,5 +1,11 @@
 # Priorización multicriterio de los hospitales con urgencia del SSVSA (DEIS)
 
+Autores:
+
+Patricio Pizarro Manzano. *
+Catherinne Pasmiño Andrade. *
+Xenia Andaur Estica
+
 Reproduce todas las cifras, tablas y figuras del manuscrito "Decisión multicriterio para priorizar la asignación de recursos entre los establecimientos del Servicio de Salud Valparaíso San Antonio".
 
 ## Ejecutar
