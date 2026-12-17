@@ -1,0 +1,13 @@
+instancia,metodo,primero_2024,primero_2025,p_bootstrap2024_del_primero_2025,K1
+base,TOPSIS,Casablanca,Casablanca,0.813,corregido
+base,SAW,Van Buren,Van Buren,1.0,corregido
+invernal,TOPSIS,Van Buren,Van Buren,0.984,corregido
+invernal,SAW,Van Buren,Van Buren,1.0,corregido
+peak,TOPSIS,Van Buren,Casablanca,0.0875,corregido
+peak,SAW,Van Buren,Van Buren,1.0,corregido
+base,TOPSIS,Casablanca,Casablanca,1.0,original
+base,SAW,Van Buren,Van Buren,0.981,original
+invernal,TOPSIS,Casablanca,Casablanca,1.0,original
+invernal,SAW,Van Buren,Van Buren,0.8455,original
+peak,TOPSIS,Casablanca,Casablanca,1.0,original
+peak,SAW,Van Buren,Van Buren,0.9355,original

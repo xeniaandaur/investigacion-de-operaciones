@@ -1,0 +1,73 @@
+instancia,metodo,pesos,normalizacion,establecimiento,puntaje,posicion
+base,TOPSIS,CRITIC,vector,Hospital Carlos Van Buren (Valparaíso),0.34662574159855225,2.0
+base,TOPSIS,CRITIC,vector,Hospital Claudio Vicuña ( San Antonio),0.1837993788755748,3.0
+base,TOPSIS,CRITIC,vector,Hospital San José (Casablanca),0.6850512450668073,1.0
+base,TOPSIS,CRITIC,minmax,Hospital Carlos Van Buren (Valparaíso),0.5202407113804497,2.0
+base,TOPSIS,CRITIC,minmax,Hospital Claudio Vicuña ( San Antonio),0.2611665421863927,3.0
+base,TOPSIS,CRITIC,minmax,Hospital San José (Casablanca),0.5818036579762899,1.0
+base,SAW,CRITIC,vector,Hospital Carlos Van Buren (Valparaíso),0.562452309161777,2.0
+base,SAW,CRITIC,vector,Hospital Claudio Vicuña ( San Antonio),0.4382428339864402,3.0
+base,SAW,CRITIC,vector,Hospital San José (Casablanca),0.6090847758461643,1.0
+base,SAW,CRITIC,minmax,Hospital Carlos Van Buren (Valparaíso),0.6618934630842982,1.0
+base,SAW,CRITIC,minmax,Hospital Claudio Vicuña ( San Antonio),0.2389300911102008,3.0
+base,SAW,CRITIC,minmax,Hospital San José (Casablanca),0.5268268397299756,2.0
+base,TOPSIS,iguales,vector,Hospital Carlos Van Buren (Valparaíso),0.5138985418986791,2.0
+base,TOPSIS,iguales,vector,Hospital Claudio Vicuña ( San Antonio),0.2881133526354232,3.0
+base,TOPSIS,iguales,vector,Hospital San José (Casablanca),0.5183720791694296,1.0
+base,TOPSIS,iguales,minmax,Hospital Carlos Van Buren (Valparaíso),0.6692588737710485,1.0
+base,TOPSIS,iguales,minmax,Hospital Claudio Vicuña ( San Antonio),0.3463999868194032,3.0
+base,TOPSIS,iguales,minmax,Hospital San José (Casablanca),0.4494897427831781,2.0
+base,SAW,iguales,vector,Hospital Carlos Van Buren (Valparaíso),0.6162974262940272,1.0
+base,SAW,iguales,vector,Hospital Claudio Vicuña ( San Antonio),0.47586683317362555,3.0
+base,SAW,iguales,vector,Hospital San José (Casablanca),0.542326401008419,2.0
+base,SAW,iguales,minmax,Hospital Carlos Van Buren (Valparaíso),0.7714463133577407,1.0
+base,SAW,iguales,minmax,Hospital Claudio Vicuña ( San Antonio),0.2991194133786982,3.0
+base,SAW,iguales,minmax,Hospital San José (Casablanca),0.4,2.0
+invernal,TOPSIS,CRITIC,vector,Hospital Carlos Van Buren (Valparaíso),0.8497730355446836,1.0
+invernal,TOPSIS,CRITIC,vector,Hospital Claudio Vicuña ( San Antonio),0.394817014285076,3.0
+invernal,TOPSIS,CRITIC,vector,Hospital San José (Casablanca),0.40310778992798,2.0
+invernal,TOPSIS,CRITIC,minmax,Hospital Carlos Van Buren (Valparaíso),0.7888881182023031,1.0
+invernal,TOPSIS,CRITIC,minmax,Hospital Claudio Vicuña ( San Antonio),0.33246071806714284,3.0
+invernal,TOPSIS,CRITIC,minmax,Hospital San José (Casablanca),0.5415456486919702,2.0
+invernal,SAW,CRITIC,vector,Hospital Carlos Van Buren (Valparaíso),0.6592428621632258,1.0
+invernal,SAW,CRITIC,vector,Hospital Claudio Vicuña ( San Antonio),0.5159478698793957,3.0
+invernal,SAW,CRITIC,vector,Hospital San José (Casablanca),0.5203610477086765,2.0
+invernal,SAW,CRITIC,minmax,Hospital Carlos Van Buren (Valparaíso),0.8553816272678847,1.0
+invernal,SAW,CRITIC,minmax,Hospital Claudio Vicuña ( San Antonio),0.29835994596125276,3.0
+invernal,SAW,CRITIC,minmax,Hospital San José (Casablanca),0.49277483148178847,2.0
+invernal,TOPSIS,iguales,vector,Hospital Carlos Van Buren (Valparaíso),0.8917972797165119,1.0
+invernal,TOPSIS,iguales,vector,Hospital Claudio Vicuña ( San Antonio),0.4280267016222472,2.0
+invernal,TOPSIS,iguales,vector,Hospital San José (Casablanca),0.30496501209205956,3.0
+invernal,TOPSIS,iguales,minmax,Hospital Carlos Van Buren (Valparaíso),0.8277152067918087,1.0
+invernal,TOPSIS,iguales,minmax,Hospital Claudio Vicuña ( San Antonio),0.3867614164853103,3.0
+invernal,TOPSIS,iguales,minmax,Hospital San José (Casablanca),0.4494897427831781,2.0
+invernal,SAW,iguales,vector,Hospital Carlos Van Buren (Valparaíso),0.6745841265284491,1.0
+invernal,SAW,iguales,vector,Hospital Claudio Vicuña ( San Antonio),0.5226372006094511,2.0
+invernal,SAW,iguales,vector,Hospital San José (Casablanca),0.4926092853803895,3.0
+invernal,SAW,iguales,minmax,Hospital Carlos Van Buren (Valparaíso),0.8827526238650651,1.0
+invernal,SAW,iguales,minmax,Hospital Claudio Vicuña ( San Antonio),0.34118914808836753,3.0
+invernal,SAW,iguales,minmax,Hospital San José (Casablanca),0.4,2.0
+peak,TOPSIS,CRITIC,vector,Hospital Carlos Van Buren (Valparaíso),0.2508012397370321,2.0
+peak,TOPSIS,CRITIC,vector,Hospital Claudio Vicuña ( San Antonio),0.13068952517980187,3.0
+peak,TOPSIS,CRITIC,vector,Hospital San José (Casablanca),0.7607693760906054,1.0
+peak,TOPSIS,CRITIC,minmax,Hospital Carlos Van Buren (Valparaíso),0.49207247052171227,2.0
+peak,TOPSIS,CRITIC,minmax,Hospital Claudio Vicuña ( San Antonio),0.2645536445488604,3.0
+peak,TOPSIS,CRITIC,minmax,Hospital San José (Casablanca),0.5771295082327841,1.0
+peak,SAW,CRITIC,vector,Hospital Carlos Van Buren (Valparaíso),0.4894360635055525,2.0
+peak,SAW,CRITIC,vector,Hospital Claudio Vicuña ( San Antonio),0.38462890309920533,3.0
+peak,SAW,CRITIC,vector,Hospital San José (Casablanca),0.6482290892058603,1.0
+peak,SAW,CRITIC,minmax,Hospital Carlos Van Buren (Valparaíso),0.6183696872037332,1.0
+peak,SAW,CRITIC,minmax,Hospital Claudio Vicuña ( San Antonio),0.23774099863747042,3.0
+peak,SAW,CRITIC,minmax,Hospital San José (Casablanca),0.5221596900152774,2.0
+peak,TOPSIS,iguales,vector,Hospital Carlos Van Buren (Valparaíso),0.3991673266171692,2.0
+peak,TOPSIS,iguales,vector,Hospital Claudio Vicuña ( San Antonio),0.21727489334368255,3.0
+peak,TOPSIS,iguales,vector,Hospital San José (Casablanca),0.6142949612210188,1.0
+peak,TOPSIS,iguales,minmax,Hospital Carlos Van Buren (Valparaíso),0.6400580198223004,1.0
+peak,TOPSIS,iguales,minmax,Hospital Claudio Vicuña ( San Antonio),0.3438033009697893,3.0
+peak,TOPSIS,iguales,minmax,Hospital San José (Casablanca),0.4494897427831781,2.0
+peak,SAW,iguales,vector,Hospital Carlos Van Buren (Valparaíso),0.5634509608724613,2.0
+peak,SAW,iguales,vector,Hospital Claudio Vicuña ( San Antonio),0.4394478991853019,3.0
+peak,SAW,iguales,vector,Hospital San José (Casablanca),0.5791768075946324,1.0
+peak,SAW,iguales,minmax,Hospital Carlos Van Buren (Valparaíso),0.7334960273857355,1.0
+peak,SAW,iguales,minmax,Hospital Claudio Vicuña ( San Antonio),0.2934106507820247,3.0
+peak,SAW,iguales,minmax,Hospital San José (Casablanca),0.4,2.0

@@ -1,0 +1,7 @@
+variable_validacion,orden,rho,p
+ocupacion_invierno_siguiente,TOPSIS,-0.5,0.6666666666666666
+ocupacion_invierno_siguiente,SAW,0.5,0.6666666666666666
+ocupacion_invierno_siguiente,referente_ocupacion,1.0,0.0
+hosp_urgencia_por_dia_cama_siguiente,TOPSIS,-0.5,0.6666666666666666
+hosp_urgencia_por_dia_cama_siguiente,SAW,0.5,0.6666666666666666
+hosp_urgencia_por_dia_cama_siguiente,referente_ocupacion,1.0,0.0

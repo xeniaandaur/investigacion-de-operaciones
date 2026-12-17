@@ -1,0 +1,25 @@
+anio,instancia,metodo,orden_observado,p_orden_observado,K1
+2024,base,TOPSIS,Casablanca-Van Buren-C. Vicuña,0.813,corregido
+2024,base,SAW,Van Buren-Casablanca-C. Vicuña,1.0,corregido
+2024,invernal,TOPSIS,Van Buren-Casablanca-C. Vicuña,0.944,corregido
+2024,invernal,SAW,Van Buren-Casablanca-C. Vicuña,0.966,corregido
+2024,peak,TOPSIS,Van Buren-Casablanca-C. Vicuña,0.8455,corregido
+2024,peak,SAW,Van Buren-Casablanca-C. Vicuña,1.0,corregido
+2025,base,TOPSIS,Casablanca-Van Buren-C. Vicuña,0.726,corregido
+2025,base,SAW,Van Buren-Casablanca-C. Vicuña,1.0,corregido
+2025,invernal,TOPSIS,Van Buren-Casablanca-C. Vicuña,0.671,corregido
+2025,invernal,SAW,Van Buren-Casablanca-C. Vicuña,1.0,corregido
+2025,peak,TOPSIS,Casablanca-Van Buren-C. Vicuña,0.9955,corregido
+2025,peak,SAW,Van Buren-Casablanca-C. Vicuña,1.0,corregido
+2024,base,TOPSIS,Casablanca-Van Buren-C. Vicuña,1.0,original
+2024,base,SAW,Van Buren-Casablanca-C. Vicuña,0.981,original
+2024,invernal,TOPSIS,Casablanca-Van Buren-C. Vicuña,1.0,original
+2024,invernal,SAW,Van Buren-Casablanca-C. Vicuña,0.8455,original
+2024,peak,TOPSIS,Casablanca-Van Buren-C. Vicuña,1.0,original
+2024,peak,SAW,Van Buren-Casablanca-C. Vicuña,0.9355,original
+2025,base,TOPSIS,Casablanca-Van Buren-C. Vicuña,1.0,original
+2025,base,SAW,Van Buren-Casablanca-C. Vicuña,0.989,original
+2025,invernal,TOPSIS,Casablanca-Van Buren-C. Vicuña,1.0,original
+2025,invernal,SAW,Van Buren-Casablanca-C. Vicuña,1.0,original
+2025,peak,TOPSIS,Casablanca-Van Buren-C. Vicuña,1.0,original
+2025,peak,SAW,Van Buren-Casablanca-C. Vicuña,0.8865,original

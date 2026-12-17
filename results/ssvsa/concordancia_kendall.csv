@@ -1,0 +1,13 @@
+familia,contexto,comparacion,tau,p,p_min_alcanzable,mismo_primer_lugar,p_holm
+metodos,base,TOPSIS vs SAW,0.3333333333333333,1.0,0.3333333333333333,False,1.0
+referente,base,TOPSIS vs ocupación,-0.3333333333333333,1.0,0.3333333333333333,False,1.0
+metodos,invernal,TOPSIS vs SAW,1.0,0.3333333333333333,0.3333333333333333,True,1.0
+referente,invernal,TOPSIS vs ocupación,0.3333333333333333,1.0,0.3333333333333333,True,1.0
+metodos,peak,TOPSIS vs SAW,1.0,0.3333333333333333,0.3333333333333333,True,1.0
+referente,peak,TOPSIS vs ocupación,0.3333333333333333,1.0,0.3333333333333333,True,1.0
+instancias,base-invernal,TOPSIS,0.3333333333333333,1.0,0.3333333333333333,False,1.0
+instancias,base-peak,TOPSIS,0.3333333333333333,1.0,0.3333333333333333,False,1.0
+instancias,invernal-peak,TOPSIS,1.0,0.3333333333333333,0.3333333333333333,True,1.0
+instancias,base-invernal,SAW,1.0,0.3333333333333333,0.3333333333333333,True,1.0
+instancias,base-peak,SAW,1.0,0.3333333333333333,0.3333333333333333,True,1.0
+instancias,invernal-peak,SAW,1.0,0.3333333333333333,0.3333333333333333,True,1.0

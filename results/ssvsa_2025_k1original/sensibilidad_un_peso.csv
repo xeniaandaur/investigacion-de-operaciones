@@ -1,0 +1,11 @@
+metodo,criterio,peso_base,primer_lugar,peso_min,peso_max
+TOPSIS,K1_ingresos_hosp,0.24094460950492932,Hospital San José (Casablanca),0.13,1.0
+TOPSIS,K2_carga_respiratoria,0.1487461870139168,Hospital San José (Casablanca),0.0,1.0
+TOPSIS,K3_carga_pediatrica,0.20426341645139917,Hospital San José (Casablanca),0.0,0.37
+TOPSIS,K4_ocupacion,0.25854847610329373,Hospital San José (Casablanca),0.0,0.59
+TOPSIS,K5_dias_estada,0.14749731092646098,Hospital San José (Casablanca),0.0,1.0
+SAW,K1_ingresos_hosp,0.24094460950492932,Hospital Carlos Van Buren (Valparaíso),0.0,0.33
+SAW,K2_carga_respiratoria,0.1487461870139168,Hospital Carlos Van Buren (Valparaíso),0.0,0.4
+SAW,K3_carga_pediatrica,0.20426341645139917,Hospital Carlos Van Buren (Valparaíso),0.09,1.0
+SAW,K4_ocupacion,0.25854847610329373,Hospital Carlos Van Buren (Valparaíso),0.15,1.0
+SAW,K5_dias_estada,0.14749731092646098,Hospital Carlos Van Buren (Valparaíso),0.0,0.43

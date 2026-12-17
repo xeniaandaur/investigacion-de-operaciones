@@ -1,0 +1,166 @@
+{
+  "config": {
+    "seed": 20261212,
+    "smaa_samples": 10000,
+    "oat_step": 0.01,
+    "criteria": [
+      "K1_ingresos_hosp",
+      "K2_carga_respiratoria",
+      "K3_carga_pediatrica",
+      "K4_ocupacion",
+      "K5_dias_estada"
+    ],
+    "types": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "instances": [
+      "base",
+      "invernal",
+      "peak"
+    ],
+    "central_instance": "invernal",
+    "referent_criterion": "K4_ocupacion",
+    "criterion_k1_original": "K1_original",
+    "synthetic": {
+      "n_rep": 2000,
+      "block_weeks": 2,
+      "seed": 20261213
+    }
+  },
+  "instances": {
+    "base": {
+      "m": 3,
+      "pymcdm": {
+        "max_abs_diff_weights": 0.0,
+        "max_abs_diff_topsis_vector": 0.0,
+        "max_abs_diff_topsis_minmax": 0.0,
+        "max_abs_diff_saw": 0.0,
+        "ok": true
+      },
+      "props_TOPSIS_CRITIC_vector": true,
+      "props_TOPSIS_CRITIC_minmax": true,
+      "props_SAW_CRITIC_vector": true,
+      "props_SAW_CRITIC_minmax": true,
+      "props_TOPSIS_iguales_vector": true,
+      "props_TOPSIS_iguales_minmax": true,
+      "props_SAW_iguales_vector": true,
+      "props_SAW_iguales_minmax": true,
+      "rank_reversal_TOPSIS": [],
+      "rank_reversal_SAW": []
+    },
+    "invernal": {
+      "m": 3,
+      "pymcdm": {
+        "max_abs_diff_weights": 5.551115123125783e-17,
+        "max_abs_diff_topsis_vector": 0.0,
+        "max_abs_diff_topsis_minmax": 8.326672684688674e-17,
+        "max_abs_diff_saw": 1.1102230246251565e-16,
+        "ok": true
+      },
+      "props_TOPSIS_CRITIC_vector": true,
+      "props_TOPSIS_CRITIC_minmax": true,
+      "props_SAW_CRITIC_vector": true,
+      "props_SAW_CRITIC_minmax": true,
+      "props_TOPSIS_iguales_vector": true,
+      "props_TOPSIS_iguales_minmax": true,
+      "props_SAW_iguales_vector": true,
+      "props_SAW_iguales_minmax": true,
+      "rank_reversal_TOPSIS": [
+        {
+          "removed": 0,
+          "pair": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rank_reversal_SAW": []
+    },
+    "peak": {
+      "m": 3,
+      "pymcdm": {
+        "max_abs_diff_weights": 8.326672684688674e-17,
+        "max_abs_diff_topsis_vector": 0.0,
+        "max_abs_diff_topsis_minmax": 1.1102230246251565e-16,
+        "max_abs_diff_saw": 1.3877787807814457e-17,
+        "ok": true
+      },
+      "props_TOPSIS_CRITIC_vector": true,
+      "props_TOPSIS_CRITIC_minmax": true,
+      "props_SAW_CRITIC_vector": true,
+      "props_SAW_CRITIC_minmax": true,
+      "props_TOPSIS_iguales_vector": true,
+      "props_TOPSIS_iguales_minmax": true,
+      "props_SAW_iguales_vector": true,
+      "props_SAW_iguales_minmax": true,
+      "rank_reversal_TOPSIS": [
+        {
+          "removed": 0,
+          "pair": [
+            1,
+            2
+          ]
+        }
+      ],
+      "rank_reversal_SAW": []
+    }
+  },
+  "validacion": {
+    "ocupacion_invierno_siguiente": {
+      "TOPSIS": {
+        "rho": 0.5,
+        "p": 0.6666666666666666
+      },
+      "SAW": {
+        "rho": 0.5,
+        "p": 0.6666666666666666
+      },
+      "referente_ocupacion": {
+        "rho": 1.0,
+        "p": 0.0
+      },
+      "dif_TOPSIS_menos_referente": {
+        "dif": -0.5,
+        "ic95_inf": -0.5,
+        "ic95_sup": -0.5,
+        "n_boot_validos": 2228
+      },
+      "dif_SAW_menos_referente": {
+        "dif": -0.5,
+        "ic95_inf": -0.5,
+        "ic95_sup": -0.5,
+        "n_boot_validos": 2228
+      }
+    },
+    "hosp_urgencia_por_dia_cama_siguiente": {
+      "TOPSIS": {
+        "rho": 0.5,
+        "p": 0.6666666666666666
+      },
+      "SAW": {
+        "rho": 0.5,
+        "p": 0.6666666666666666
+      },
+      "referente_ocupacion": {
+        "rho": 1.0,
+        "p": 0.0
+      },
+      "dif_TOPSIS_menos_referente": {
+        "dif": -0.5,
+        "ic95_inf": -0.5,
+        "ic95_sup": -0.5,
+        "n_boot_validos": 2228
+      },
+      "dif_SAW_menos_referente": {
+        "dif": -0.5,
+        "ic95_inf": -0.5,
+        "ic95_sup": -0.5,
+        "n_boot_validos": 2228
+      }
+    }
+  }
+}

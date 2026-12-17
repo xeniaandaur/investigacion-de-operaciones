@@ -1,0 +1,19 @@
+instancia,metodo,variante,tau,p,mismo_primer_lugar
+base,TOPSIS,otra normalización,0.3333333333333333,1.0,False
+base,TOPSIS,pesos iguales,1.0,0.3333333333333333,True
+base,SAW,otra normalización,0.3333333333333333,1.0,False
+base,SAW,pesos iguales,0.3333333333333333,1.0,False
+base,TOPSIS,inversiones al quitar 1 alternativa,1.0,,
+base,SAW,inversiones al quitar 1 alternativa,0.0,,
+invernal,TOPSIS,otra normalización,0.3333333333333333,1.0,False
+invernal,TOPSIS,pesos iguales,1.0,0.3333333333333333,True
+invernal,SAW,otra normalización,0.3333333333333333,1.0,False
+invernal,SAW,pesos iguales,1.0,0.3333333333333333,True
+invernal,TOPSIS,inversiones al quitar 1 alternativa,1.0,,
+invernal,SAW,inversiones al quitar 1 alternativa,0.0,,
+peak,TOPSIS,otra normalización,0.3333333333333333,1.0,False
+peak,TOPSIS,pesos iguales,1.0,0.3333333333333333,True
+peak,SAW,otra normalización,0.3333333333333333,1.0,False
+peak,SAW,pesos iguales,0.3333333333333333,1.0,False
+peak,TOPSIS,inversiones al quitar 1 alternativa,1.0,,
+peak,SAW,inversiones al quitar 1 alternativa,0.0,,

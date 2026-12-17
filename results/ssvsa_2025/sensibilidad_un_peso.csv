@@ -1,0 +1,11 @@
+metodo,criterio,peso_base,primer_lugar,peso_min,peso_max
+TOPSIS,K1_ingresos_hosp,0.17287038736461877,Hospital Carlos Van Buren (Valparaíso),0.0,1.0
+TOPSIS,K2_carga_respiratoria,0.2496209852440518,Hospital Carlos Van Buren (Valparaíso),0.0,0.64
+TOPSIS,K3_carga_pediatrica,0.14219490500382373,Hospital Carlos Van Buren (Valparaíso),0.0,1.0
+TOPSIS,K4_ocupacion,0.1921598761497689,Hospital Carlos Van Buren (Valparaíso),0.0,1.0
+TOPSIS,K5_dias_estada,0.24315384623773664,Hospital Carlos Van Buren (Valparaíso),0.0,0.65
+SAW,K1_ingresos_hosp,0.17287038736461877,Hospital Carlos Van Buren (Valparaíso),0.0,1.0
+SAW,K2_carga_respiratoria,0.2496209852440518,Hospital Carlos Van Buren (Valparaíso),0.0,0.64
+SAW,K3_carga_pediatrica,0.14219490500382373,Hospital Carlos Van Buren (Valparaíso),0.0,1.0
+SAW,K4_ocupacion,0.1921598761497689,Hospital Carlos Van Buren (Valparaíso),0.0,1.0
+SAW,K5_dias_estada,0.24315384623773664,Hospital Carlos Van Buren (Valparaíso),0.0,0.67
